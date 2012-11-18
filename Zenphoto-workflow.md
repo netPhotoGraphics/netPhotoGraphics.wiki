@@ -33,21 +33,22 @@ Releases are made against the Master branch. Typically the Zenphoto team makes m
 1. Update the Zenphoto version define 
  * Set to reflect the release, e.g. 1.4.4 => 1.4.4.1 for the first support release.
  * Commit to the master branch.
-1. Tag the master branch with the release number.
- * `git tag  -a  -m”version 1.4.4 Beta” v1.4.4Beta`
+
+1. Tag the master branch with the release number*.
+ * `git tag  -a  -m”Zenphoto version 1.4.4” Zenphoto-1.4.4`
+ * *Download links on the site front page are tied to the titlelink of the latest entry in the _release_ news category. It important the _tags_ and the release post _titlelinks_ always follow `zenphoto-1.4.4` format so they the links are correct.
+
 1. Push the tags to the repository
  * `git push --tags`
+
 1. Rebase development releases to the new Master head. (Note: rebasing may occur more often as indicated by changes in the Master.)
-
-1. Mark the old version "Deprecated" and the new version "Featured" "Type-Archive" and ("OpSys?-All" for the Zip/"OpSys?-Linux" for tar.gz)
-
-1. Download links on the site front page are tied to the titlelink of the latest entry in the “release” news category. The link generates a <titlelink>.zip/.tar.gz download link to the google code page. So it is important the release post titlelinks always follow “zenphoto-1.4.2” so they match the archive file names.
 
 1. Publish the release News post. Make it "Stick to top" and remove the sticky on older releases news articles. Don't forget to tweet it (we manually tweet because sometimes you wish to address another Tweeter so he is aware that we use his tool for example. This needs to be done via Twitter directly)
 
 1. Purge the HTML cache so that the site index page refreshes with the new download links (an automatic option from the news article publication.)
- * Purge the RSS cache (our Facebook page gets the info from here).
- * Post a message on the Zenphoto Announce Google group and on the Google+ page.
+1. Purge the RSS cache (our Facebook page gets the info from here).
+1. Post a message on the Zenphoto Announce Google group and on the Google+ page.
+
  * Update Track
  * Mark the release as Released (both verions and milestones).
  * Make it the default release for tickets. 
