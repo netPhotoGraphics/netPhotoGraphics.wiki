@@ -41,7 +41,9 @@ Releases are made against the Master branch. Typically the Zenphoto team makes m
 1. Push the tags to the repository
  * `git push --tags`
 
-1. Rebase development releases to the new Master head. (Note: rebasing may occur more often as indicated by changes in the Master.)
+1. Rebase development releases to the new Master head. 
+(With the development branch active: `git rebase master`)
+Note: rebasing may occur more often as indicated by changes in the Master.
 
 1. Publish the release News post. Make it "Stick to top" and remove the sticky on older releases news articles. Don't forget to tweet it (we manually tweet because sometimes you wish to address another Tweeter so he is aware that we use his tool for example. This needs to be done via Twitter directly)
 
