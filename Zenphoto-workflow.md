@@ -24,10 +24,22 @@ Most bug fixes are small developments and do not require branches. It is up to t
 # Workflow
 _Release development_ is done in branches off the Master. Bug fixes are applied to the Master. _Feature development_ branches should be _rebased_ to the head of the Master at least every time a support release is tagged. If the bug fix is significant a _rebase_ should be performed once the fix is committed. _Feature development_ branches are optional and triggered when co-operative development is required. These will be branches off the associated _Release development_ branch. _Rebasing_ of these branches is at the disgression of the developer assigned the feature.
 
-
 # GitHub _Issues_
 The team will use the GitHub _Issues_ facility to track both bugs and feature requests. While we do monitor the support forum, that venue does not provide any tracking capability. Any user wishing to insure his problem/request is acted upon needs to document it in an _Issue_.
 
 # Zenphoto release process
+Releases are made against the Master branch. Typically the Zenphoto team makes major releases on a six month cycle and support releases every month. This schedule may change as need dictates.
+
+1. Update the Zenphoto version define 
+ * Set to reflect the release, e.g. 1.4.4 => 1.4.4.1 for the first support release.
+ * Commit to the master branch.
+1. Tag the master branch with the release number.
+ * git tag –a –m"_release message_" _version string_
+  `git tag  -a  -m”version 1.4.4 Beta” v1.4.4Beta`
+ * Push the tags to the repository
+  `git push --tags`
+1. Rebase development releases to the new Master head. (Note: rebasing may occur more often as indicated by changes in the Master.)
+
+
 
 
