@@ -13,7 +13,7 @@ There will be one or more branches containing development for the next major rel
 There may be published branches off a _release development_ branch for feature development. This would occur when the team feels that co-operative work on the feature is required, such as for extended testing. These branches will be named after the feature they contain.
 
 ## _Unpublished (local)_ branches
-Since the Zenphoto team is quite small, most developmen is done locally by individual developers. These features will not show up in a _Feature development_ branch until the developer feels he has finished or that co-operative development is warranted.
+Since the Zenphoto team is quite small, most development is done locally by individual developers. These features will not show up in a _Feature development_ branch until the developer feels he has finished or that co-operative development is warranted.
 
 ### Localization
 Language translation is typically done by individual translators. When no co-operative translation effort is in place, the translator need not maintain any branches, published or otherwise. Instead changes are made locally and committed directly to the appropriate published branch.
@@ -22,7 +22,7 @@ Language translation is typically done by individual translators. When no co-ope
 Most bug fixes are small developments and do not require branches. It is up to the developer to decide if a branch should be created (published or not) or if the changes should simply be committed and merged with the Master branch.
 
 ## Workflow
-_Release development_ is done in branches off the Master. Bug fixes are applied to the Master. _Feature development_ branches should be _rebased_ to the head of the Master at least every time a support release is tagged. If the bug fix is significant a _rebase_ should be performed once the fix is committed. _Feature development_ branches are optional and triggered when co-operative development is required. These will be branches off the associated _Release development_ branch. _Rebasing_ of these branches is at the disgression of the developer assigned the feature.
+_Release development_ is done in branches off the Master. Bug fixes are applied to the Master. _Feature development_ branches should be _rebased_ to the head of the Master at least every time a support release is tagged. If the bug fix is significant a _rebase_ should be performed once the fix is committed. _Feature development_ branches are optional and triggered when co-operative development is required. These will be branches off the associated _Release development_ branch. _Rebasing_ of these branches is at the discretion of the developer assigned the feature.
 
 ## GitHub _Issues_
 The team will use the GitHub _Issues_ facility to track both bugs and feature requests. While we do monitor the support forum, that venue does not provide any tracking capability. Any user wishing to insure his problem/request is acted upon needs to document it in an _Issue_.
@@ -53,7 +53,7 @@ Releases are made against the Master branch. Typically the Zenphoto team makes m
 
 1. Close the release milestone
 
-1. Create a new milestone for the next relese (if it has not already been created.)
+1. Create a new milestone for the next release (if it has not already been created.)
 
 1. Move any outstanding tickets for the release to the next milestone.
 
