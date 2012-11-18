@@ -1,24 +1,24 @@
 This page describes the workflow adopted by the Zenphoto team. The document uses terminology from the GUI GitHub for Windows/Mac.
 
 # Published branches
-## Master
+### Master
 The _master branch_ contains the production version of Zenphoto. That is it is the current Zenphoto release. Tags in the branch mark specific "released" versions of Zenphoto code, There will be a tag for the major releases as well as for the support releases within that release. 
 
 This branch replaces the "trunc nightly builds". Users needing fixes not yet in support releases should download the current _master_ branch. Bug fixes are applied only to the head of this branch. 
 
-## _Release development_
+### _Release development_
 There will be one or more branches containing development for the next major release. These will be named for the release targeted. E.g. the _1.4.5_ branch contains the current state of the Zenphoto 1.4.5 release. The only tagging of these development releases would be for _beta_ versions.
 
-## _Feature development_
+### _Feature development_
 There may be published branches off a _release development_ branch for feature development. This would occur when the team feels that co-operative work on the feature is required, such as for extended testing. These branches will be named after the feature they contain.
 
 # _Unpublished (local)_ branches
 Since the Zenphoto team is quite small, most developmen is done locally by individual developers. These features will not show up in a _Feature development_ branch until the developer feels he has finished or that co-operative development is warranted.
 
-## Localization
+### Localization
 Language translation is typically done by individual translators. When no co-operative translation effort is in place, the translator need not maintain any branches, published or otherwise. Instead changes are made locally and committed directly to the appropriate published branch.
 
-## Bug fixes
+### Bug fixes
 Most bug fixes are small developments and do not require branches. It is up to the developer to decide if a branch should be created (published or not) or if the changes should simply be committed and merged with the Master branch.
 
 # Workflow
