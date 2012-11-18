@@ -31,19 +31,20 @@ The team will use the GitHub _Issues_ facility to track both bugs and feature re
 Releases are made against the Master branch. Typically the Zenphoto team makes major releases on a six month cycle and support releases every month. This schedule may change as need dictates.
 
 1. Update the Zenphoto version define 
- * Set to reflect the release, e.g. 1.4.4 => 1.4.4.1 for the first support release.
- * Commit to the master branch.
+ <br />Set to reflect the release, e.g. 1.4.4 => 1.4.4.1 for the first support release.
+ <br />Commit to the master branch.
 
 1. Tag the master branch with the release number*.
- * `git tag  -a  -m”Zenphoto version 1.4.4” Zenphoto-1.4.4`
- * *Download links on the site front page are tied to the titlelink of the latest entry in the _release_ news category. It important the _tags_ and the release post _titlelinks_ always follow `zenphoto-1.4.4` format so the links are correct.
+ <br />`git tag  -a  -m”Zenphoto version 1.4.4” Zenphoto-1.4.4`
+ <br />*Download links on the site front page are tied to the titlelink of the latest entry in the _release_ news category. It important the _tags_ and the release post _titlelinks_ always follow `zenphoto-1.4.4` format so the links are correct.
 
 1. Push the tags to the repository
- * `git push --tags`
+ <br />`git push --tags`
 
 1. Rebase development releases to the new Master head. 
-(With the development branch active: `git rebase master`)
-Note: rebasing may occur more often as indicated by changes in the Master.
+<br />With the development branch active: 
+<br />`git rebase master`
+<br />Note: rebasing may occur more often as indicated by changes in the Master.
 
 1. Publish the release News post. Make it "Stick to top" and remove the sticky on older releases news articles. Don't forget to tweet it (we manually tweet because sometimes you wish to address another Tweeter so he is aware that we use his tool for example. This needs to be done via Twitter directly)
 
