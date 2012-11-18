@@ -46,14 +46,16 @@ Releases are made against the Master branch. Typically the Zenphoto team makes m
 1. Publish the release News post. Make it "Stick to top" and remove the sticky on older releases news articles. Don't forget to tweet it (we manually tweet because sometimes you wish to address another Tweeter so he is aware that we use his tool for example. This needs to be done via Twitter directly)
 
 1. Purge the HTML cache so that the site index page refreshes with the new download links (an automatic option from the news article publication.)
+
 1. Purge the RSS cache (our Facebook page gets the info from here).
+
 1. Post a message on the Zenphoto Announce Google group and on the Google+ page.
 
- * Update Track
- * Mark the release as Released (both verions and milestones).
- * Make it the default release for tickets. 
- * Make the next release the default milestone for tickets. 
- * Move any outstanding tickets for the release to the next milestone.
+1. Close the release milestone
+
+1. Create a new milestone for the next relese (if it has not already been created.)
+
+1. Move any outstanding tickets for the release to the next milestone.
 
 
 
