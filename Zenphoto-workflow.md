@@ -38,8 +38,10 @@ Releases are made against the Master branch. Typically the Zenphoto team makes m
  * `git tag  -a  -m”Zenphoto version 1.4.4” Zenphoto-1.4.4`
  * *Download links on the site front page are tied to the titlelink of the latest entry in the _release_ news category. It important the _tags_ and the release post _titlelinks_ always follow `zenphoto-1.4.4` format so they the links are correct.
 
+
 1. Push the tags to the repository
  * `git push --tags`
+
 
 1. Rebase development releases to the new Master head. (Note: rebasing may occur more often as indicated by changes in the Master.)
 
