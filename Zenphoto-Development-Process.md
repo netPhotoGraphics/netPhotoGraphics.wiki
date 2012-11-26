@@ -24,6 +24,8 @@ Most bug fixes are small developments and do not require branches. It is up to t
 ## Workflow
 _Release development_ is done in branches off the Master. Bug fixes are applied to the Master. _Feature development_ branches should be _rebased_ to the head of the Master at least every time a support release is tagged. If the bug fix is significant a _rebase_ should be performed once the fix is committed. _Feature development_ branches are optional and triggered when co-operative development is required. These will be branches off the associated _Release development_ branch. _Rebasing_ of these branches is at the discretion of the developer assigned the feature.
 
+Zenphoto uses GitHub commit ids for its "release number". The id of the latest commit should be stored in the _zp-core/githead_ file whenever you have completed a series of development or bug fix commits. Setup triggers off this value to know that it needs to be re-run to perform any needed migration from older versions. In addition, this is a useful tag to know if the install a user is running contains particular fixes. 
+
 ## GitHub _Issues_
 The team will use the GitHub _Issues_ facility to track both bugs and feature requests. While we do monitor the support forum, that venue does not provide any tracking capability. Any user wishing to insure his problem/request is acted upon needs to document it in an _Issue_.
 
