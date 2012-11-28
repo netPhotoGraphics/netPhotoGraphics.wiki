@@ -34,6 +34,7 @@ Releases are made against the Master branch. Typically the Zenphoto team makes m
 
 1. Update the Zenphoto version define 
  <br />Set to reflect the release, e.g. 1.4.4 => 1.4.4.1 for the first support release.
+ <br />Update the release number to the _GitHead id_.
  <br />Commit to the master branch.
 
 1. Tag the master branch with the release number*.
