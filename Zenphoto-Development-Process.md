@@ -36,20 +36,22 @@ Releases are made against the Master branch. Typically the Zenphoto team makes m
  <br />Set to reflect the release, e.g. 1.4.4 => 1.4.4.1 for the first support release.
  <br />Update the release number to the _GitHead id_.
  <br />Commit to the master branch.
+ <br /> 
+The _DevTools_ repository `git_head` scripts will these steps.
 
-1. Tag the master branch with the release number*.
- <br />`git tag  -a  -m”Zenphoto version 1.4.4” Zenphoto-1.4.4`
+
+1. Tag the master branch with the release number*. `git tag  -a  -m”Zenphoto version 1.4.4” Zenphoto-1.4.4`
  <br />*Download links on the site front page are tied to the titlelink of the latest entry in the _release_ news category. It important the _tags_ and the release post _titlelinks_ always follow `zenphoto-1.4.4` format so the links are correct.
-
-1. Push the tags to the repository
- <br />`git push --tags`
+ <br />Push the tags to the repository. `git push --tags` 
+ <br /> 
+The _DevTools_ repository `tag` script will do these steps.
 
 1. Rebase development releases to the new Master head. Note:** rebasing may occur more often as indicated by changes in the Master.
 <br />With the development branch active: 
 <br />`git rebase master`
 <br />`git pull`
 <br />Your local copy of the development branch will now be merged and based from the head of the Master branch.
-<br />If the if the bug fixes of the Master do not conflict with or have been applied to any development code the rebase can be done more speedily by `git rebase --strategy-option=theirs master` but be aware that this may omit conflicting bug fix changes. You should verify that all fixes are still present before commiting the merged rebase. 
+<br />If the if the bug fixes of the Master do not conflict with or have been applied to any development code the rebase can be done more speedily by `git rebase --strategy-option=theirs master` but be aware that this may omit conflicting bug fix changes. You should verify that all fixes are still present before commiting the merged rebase. The _DevTools_ `rebase` script will rebase with this mechanism.
 
 1. Publish the release News post. Make it "Stick to top" and remove the sticky on older releases news articles. Don't forget to post the article to the _Zenphoto-announce_ Google group and to tweet it. The _announce_ plugin will do the former and the _tweet_news_ the latter if you check the appropriate boxes in the article's _general_ box. (we manually tweet because sometimes you wish to address another Tweeter so he is aware that we use his tool for example. This needs to be done via Twitter directly)
 
