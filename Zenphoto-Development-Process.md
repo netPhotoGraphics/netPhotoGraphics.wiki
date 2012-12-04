@@ -51,7 +51,7 @@ Releases are made against the Master branch. Typically the Zenphoto team makes m
 <br />Your local copy of the development branch will now be merged and based from the head of the Master branch.
 <br />If the if the bug fixes of the Master do not conflict with or have been applied to any development code the rebase can be done more speedily by `git rebase --strategy-option=theirs master` but be aware that this may omit conflicting bug fix changes. You should verify that all fixes are still present before commiting the merged rebase. 
 
-1. Publish the release News post. Make it "Stick to top" and remove the sticky on older releases news articles. Don't forget to tweet it (we manually tweet because sometimes you wish to address another Tweeter so he is aware that we use his tool for example. This needs to be done via Twitter directly)
+1. Publish the release News post. Make it "Stick to top" and remove the sticky on older releases news articles. Don't forget to post the article to the _Zenphoto-announce_ Google group and to tweet it. The _announce_ plugin will do the former and the _tweet_news_ the latter if you check the appropriate boxes in the article's _general_ box. (we manually tweet because sometimes you wish to address another Tweeter so he is aware that we use his tool for example. This needs to be done via Twitter directly)
 
 1. Purge the HTML cache so that the site index page refreshes with the new download links (an automatic option from the news article publication.)
 
