@@ -41,7 +41,7 @@ The _DevTools_ repository `git_head` scripts will these steps.
 
 
 1. Tag the master branch with the release number*. `git tag  -a  -m”Zenphoto version 1.4.4” Zenphoto-1.4.4`
- <br />*Download links on the site front page are tied to the titlelink of the latest entry in the _changelog_ news category. It important the _tags_ and the release post _titlelinks_ always follow `zenphoto-1.4.4` format so the links are correct.
+ <br />*Download links on the site front page are tied to the titlelink of the latest entry in the _changelog_ news category (Remember that the article should also be in the parent _news_ news category so our three main sections are kept). It important the _tags_ and the release post _titlelinks_ always follow `zenphoto-1.4.4` format so the links are correct.
  <br />Push the tags to the repository. `git push --tags` 
  <br /> 
 The _DevTools_ repository `tag` script will do these steps.
