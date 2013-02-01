@@ -59,11 +59,11 @@ The _DevTools_ repository `tag` script will do these steps.
 
 1. Purge the RSS cache (our Facebook page gets the info from here).
 
-1. Post a message on the Zenphoto Announce Google group and on the Google+ page.
+1. Post a message on the Google+ page.
 
 1. Close the release milestone
 
-1. Create a new milestone for the next release (if it has not already been created.)
+1. Create a new milestone for the next release (if it has not already been created.) Create a new label for issues.
 
 1. Move any outstanding tickets for the release to the next milestone.
 
