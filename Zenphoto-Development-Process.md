@@ -61,8 +61,6 @@ You need to post on the Zenphoto Google+ plage manually. You have to be logged i
 
 1. Purge the RSS cache (our Facebook page gets the info from here).
 
-1. Post a message on the Google+ page.
-
 1. Close the release milestone
 
 1. Create a new milestone for the next release (if it has not already been created.) Create a new label for issues.
