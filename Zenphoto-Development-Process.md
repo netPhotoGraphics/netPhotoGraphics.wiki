@@ -54,8 +54,10 @@ The _DevTools_ repository `tag` script will do these steps.
 <br />If the if the bug fixes of the Master do not conflict with or have been applied to any development code the rebase can be done more speedily by `git rebase --strategy-option=theirs master` but be aware that this may omit conflicting bug fix changes. You should verify that all fixes are still present before commiting the merged rebase. The _DevTools_ repository `rebase` script will rebase with this mechanism.
 
 1. Publish the release News post. Make it "Stick to top" and remove the sticky on older releases news articles. 
-Don't forget to post the article to the _Zenphoto-announce_ Google group and to tweet it. The _announce_ plugin will do the former and the _tweet_news_ the latter if you check the appropriate boxes in the article's _general_ box. 
-You need to post on the Zenphoto Google+ plage manually. You have to be logged in with your Google account. It is required that you have a G+ account and that you are administrator of the Zenphoto G+ page. You should see on the page a note to switch to it. Alternatively you can switch on the "pages" icon on the left sidebar as well. 
+
+ a. Post the article to the _Zenphoto-announce_ Google group and to tweet it. The _announce_ plugin will do the former and the _tweet_news_ the latter if you check the appropriate boxes in the article's _general_ box. 
+
+ b. Post on the Zenphoto Google+ plage manually. You have to be logged in with your Google account. It is required that you have a G+ account and that you are administrator of the Zenphoto G+ page. You should see on the page a note to switch to it. Alternatively you can switch on the "pages" icon on the left sidebar as well. 
 
 1. Purge the HTML cache so that the site index page refreshes with the new download links (an automatic option from the news article publication.)
 
