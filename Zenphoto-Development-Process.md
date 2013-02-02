@@ -12,16 +12,16 @@ There will be one or more branches containing development for the next major rel
 ### _Feature development_
 There may be published branches off a _release development_ branch for feature development. This would occur when the team feels that co-operative work on the feature is required, such as for extended testing. These branches will be named after the feature they contain.
 
-## _Unpublished (local)_ branches
+## _Temporary_ branches
 Since the Zenphoto team is quite small, most development is done locally by individual developers. These features will not show up in a _Feature development_ branch until the developer feels he has finished or that co-operative development is warranted.
 
 ### Localization
 Language translation is typically done by individual translators. When no co-operative translation effort is in place, the translator need not maintain any branches, published or otherwise. Instead changes are made locally and committed directly to the appropriate published branch.
 
-## Workflow
-_Release development_ and _bug fixes_ must be done in branches off the Master (or the next release.) __Note__: It is important that you do not commit directly to the __master__ branch. We have tried to use _rebasing_ to keep migrate the fixes from the __master__ branch to the _development_ branch. Unfortunately that process becomes increasingly more resource consuming as you go along, to the point that a support release's worth of changes makes the process unmanageable. 
+### Workflow
+_Release development_ and _bug fixes_ must be done in temporary  branches off the Master (or the next release.) __Note__: It is important that you do not commit directly to the __master__ branch. We have tried to use _rebasing_ to keep migrate the fixes from the __master__ branch to the _development_ branch. Unfortunately that process becomes increasingly more resource consuming as you go along, to the point that a support release's worth of changes makes the process unmanageable. 
 
-Create a branch to commit your changes. Publish the branch when you are ready to apply the changes to the repository. Then go to _GitHub_ and make one or more pull requests of your branch. For bug fixes that apply both to the current release and to the _development_ release you should create a pull request the __master__ branch and a second pull request for the _development_ branch. You may then merge the pull requests.
+Create a branch to commit your changes. Publish the branch when you are ready to apply the changes to the repository. Then go to _GitHub_ and make one or more pull requests of your branch. For bug fixes that apply both to the current release and to the _development_ release you should create a pull request the __master__ branch and a second pull request for the _development_ branch. You may then merge the pull requests and un-publish/delete the temporary branch.
 
 Zenphoto uses GitHub commit ids for its "release number". The id of the latest commit should be stored in the _zp-core/githead_ file whenever you have completed a series of development or bug fix commits. Setup triggers off this value to know that it needs to be re-run to perform any needed migration from older versions. In addition, this is a useful tag to know if the install a user is running contains particular fixes. 
 
