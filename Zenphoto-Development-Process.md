@@ -18,9 +18,6 @@ Since the Zenphoto team is quite small, most development is done locally by indi
 ### Localization
 Language translation is typically done by individual translators. When no co-operative translation effort is in place, the translator need not maintain any branches, published or otherwise. Instead changes are made locally and committed directly to the appropriate published branch.
 
-### Bug fixes
-Most bug fixes are small developments and do not require branches. It is up to the developer to decide if a branch should be created (published or not) or if the changes should simply be committed and merged with the Master branch.
-
 ## Workflow
 _Release development_ and _bug fixes_ must be done in branches off the Master (or the next release.) __Note__: It is important that you do not commit directly to the __master__ branch. We have tried to use _rebasing_ to keep migrate the fixes from the __master__ branch to the _development_ branch. Unfortunately that process becomes increasingly more resource consuming as you go along, to the point that a support release's worth of changes makes the process unmanageable. 
 
