@@ -14,3 +14,15 @@
 5. **If you ever do "rewrite history" on a main branch and push it,** (intentionally or unintentionally) you don't ever need to destroy the branch—just `git push -f` to force push the branch in whatever state you want it to be, and then people will simply have to force pull it to overwrite their local branches (with `git pull -f`). Not the end of the world, and easier than re-creating the branch from nothing.
 
 6. You can easily revert (reverse) a single commit by committing another [revert commit to reverse the commit or range of commits you want to undo](http://www.kernel.org/pub/software/scm/git/docs/git-revert.html). This is cleaner if the change was intended and made it to the main branch, but needs to be reversed, so that all history is kept. Run `git revert COMMIT..RANGE`, for example `git revert HEAD^3` to revert the 3rd-to-last commit, or `git revert 81af24c..104c7be` to revert all commits between and including those two.
+
+## Dealing with pull requests based on the incorrect branch.
+
+`git fetch` to bring down all new branches and sync with the remote without merging anything.
+
+First create your new temporary branch, starting with whatever branch you want it based on -- `git checkout master` then `git checkout -b branchname`
+
+(As an interim step here, you may have to add the user's fork as a separate remote. To do this, run `git remote add userxyz https://github/url/to/remote.git`—then `git fetch` again to pull down their branch, and replace origin below with userxyz, the name you gave to their fork)
+
+Next merge the remote branch that the pull is for: `git merge origin/pull_request_branch_name`
+
+The steps would be similar with a GUI client—create and checkout the new branch, then merge with the remote pull request branch.
