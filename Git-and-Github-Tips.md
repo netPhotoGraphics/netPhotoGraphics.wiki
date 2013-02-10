@@ -26,3 +26,5 @@ First create your new temporary branch, starting with whatever branch you want i
 Next merge the remote branch that the pull is for: `git merge origin/pull_request_branch_name`
 
 The steps would be similar with a GUI client—create and checkout the new branch, then merge with the remote pull request branch.
+
+**Alternatively, you can simply check out their fork to test.** Add the remote for the user's fork as in the instruction in parentheses above, then simply check it out: `git checkout userxyz/branch_name`. You can test right there with their code, or create a new branch based on it to continue testing, whatever you like.
