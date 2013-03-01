@@ -21,7 +21,7 @@
 
 First create your new temporary branch, starting with whatever branch you want it based on -- `git checkout master` then `git checkout -b branchname`
 
-(As an interim step here, you may have to add the user's fork as a separate remote. To do this, run `git remote add <userxyz> https://github.com/<userxyz>/<repository>.git`—then `git fetch <userxyz>` again to pull down their branch, and replace origin below with \<userxyz\>, the name you gave to their fork. Their \<pull_request_branch_name\> is most likely _master_)
+(As an interim step here, you may have to add the user's fork as a separate remote. To do this, run `git remote add <userxyz> https://github.com/<userxyz>/<repository>.git`—then `git fetch <userxyz>` again to pull down their branch, and replace origin below with \<userxyz\>, the name you gave to their fork. Their \<pull_request_branch_name\> is most likely _master_.) Review your remotes by `git remote`.
 
 Next merge the remote branch that the pull is for: `git merge origin/<pull_request_branch_name>`
 
