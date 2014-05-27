@@ -1,1 +1,3 @@
-Welcome to the zenphoto wiki!
+Table of contents
+
+[https://github.com/ZenPhoto20/ZenPhoto20/wiki/Coding-style](Coding Style)
