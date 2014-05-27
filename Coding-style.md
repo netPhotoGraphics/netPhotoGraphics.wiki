@@ -15,8 +15,9 @@ The area it does not do so well with is transitions between in-line HTML and PHP
 
 `<?php if ($_logotype) { ?>`
 
-`	<a style="display:block;" href="<?php echo getGalleryIndexURL(); ?>"><img src="<?php echo $_zp_themeroot; ?>/images/<?php echo $_logofile; ?>" alt="<?php echo getBareGalleryTitle(); ?>" /></a>
-<?php } else { ?>`
+`	<a style="display:block;" href="<?php echo getGalleryIndexURL(); ?>"><img src="<?php echo $_zp_themeroot; ?>/images/<?php echo $_logofile; ?>" alt="<?php echo getBareGalleryTitle(); ?>" /></a>`
+
+`<?php } else { ?>`
 
 `	<h2 id="logo"><a href="<?php echo getGalleryIndexURL(); ?>"><?php echo getBareGalleryTitle(); ?></a></h2>`
 
