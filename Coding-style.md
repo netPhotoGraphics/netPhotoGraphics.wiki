@@ -56,3 +56,4 @@ I find the following much easier to read (and therefore to maintain):
 
 (Editor's note: The GitHub WIKI formatting makes this especially hard to show since it tends to run lines together. I the blank lines above are largely to force a new line. Maybe there is a better way...)
 
+The major difference between these two code snippets is that the control logic (if...then) stands out in the second example and is masked in the first. Note however that line is not separated out. It could well have been, and were it more complicates it should be. But in this case I felt that the code was simple enough to treat it as an entity.
