@@ -37,3 +37,35 @@ I find the following much easier to read (and therefore to maintain):
 The major difference between these two code snippets is that the control logic (_if...then_) stands out in the second example and is masked in the first. Note however that line is not separated out. It could well have been, and were it more complicates it should be. But in this case I felt that the code was simple enough to treat it as an entity.
 
 Unfortunately I have found no way to get NetBeans to apply this formatting automatically. Also, It is not worth the effort to seek out these kinds of issues, so existing code may not meet these rules. It will get reformatted when the code is visited for some other reason.
+
+PHP short tags should be avoided like the plague as some installations do not allow them:
+
+ <?php ....
+
+instead of 
+ <? ....
+
+Simple PHP statements embedded in HTML, especially in HTML tags should be enclosed on the same line:
+
+ <div>
+   <p>
+     <?php echo gettext('Test'); ?>
+     <img src="<?php echo $url; ?>" />
+  </p>
+ </div>
+
+But:
+
+ <?php If (function_exists('printAddToFavorites')) printAddToFavorites($_zp_current_image); ?>
+ <?php @call_user_func('printRating'); ?>
+ <?php @call_user_func('printGoogleMap'); ?>
+
+would be better rendered: 
+
+ <?php 
+ If (function_exists('printAddToFavorites')) printAddToFavorites($_zp_current_image); 
+ @call_user_func('printRating'); 
+ @call_user_func('printGoogleMap'); 
+ ?>
+
+Because performance is better when there are not unnecessary transitions between PHP and HTML.
