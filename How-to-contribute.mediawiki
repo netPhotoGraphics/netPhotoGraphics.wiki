@@ -12,3 +12,5 @@ You can keep your fork up-to-date with ZenPhoto20 by executing the following Git
  git remote add upstream https://github.com/ZenPhoto20/ZenPhoto20.git
  git fetch upstream
  git merge upstream/master
+
+The development repository has a Windows batch file named `upstream20.bat` that contains these lines. Generally the Git desktop client will have a link that will get you to a shell with the appropriate environment setup.
