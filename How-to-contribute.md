@@ -6,3 +6,9 @@ Now you can clone the fork to your desktop so you can make your changes to it. Y
 
 Once you are satisfied with your changes, make a "pull request" to update the ZenPhoto20 master. You can find the "pull request" link on the right sidebar of your repository. Click on the link, then on the "new pull request" button. The defaults for the request will make a request to pull your changes to the ZenPhoto20 master branch.
 
+You can keep your fork up-to-date with ZenPhoto20 by executing the following Git commands:
+
+git remote remove upstream
+git remote add upstream https://github.com/ZenPhoto20/ZenPhoto20.git
+git fetch upstream
+git merge upstream/master
