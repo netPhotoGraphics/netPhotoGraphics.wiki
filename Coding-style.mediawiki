@@ -34,7 +34,7 @@ I find the following much easier to read (and therefore to maintain):
  }
  ?>
 
-The major difference between these two code snippets is that the control logic (''if...then'') stands out in the second example and is masked in the first. Note however that the first line is not separated out. It could well have been, and were it more complicates it should be. But in this case I felt that the code was simple enough to treat it as an entity.
+The major difference between these two code snippets is that the control logic (''if...else...'') stands out in the second example and is masked in the first. Note however that the first line is not separated out. It could well have been, and were it more complicates it should be. But in this case I felt that the code was simple enough to treat it as an entity.
 
 Unfortunately I have found no way to get NetBeans to apply this formatting automatically. Also, It is not worth the effort to seek out these kinds of issues, so existing code may not meet these rules. It will get reformatted when the code is visited for some other reason.
 
